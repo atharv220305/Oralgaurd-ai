@@ -1,0 +1,922 @@
+PROJECT NAME: ORALGUARD AI 2.0
+
+PROJECT TYPE:
+AI-powered oral health assessment, interactive 3D oral anatomy,
+and healthcare navigation platform.
+
+PRIMARY OBJECTIVE:
+Transform the EXISTING OralGuard AI application into a
+premium, modern, interactive, responsive, and functionally
+reliable healthcare technology product.
+
+The upgrade must include:
+
+1. A comprehensive UI/UX redesign.
+2. A genuinely interactive 3D Oral Map.
+3. Individual tooth and oral structure selection.
+4. Smooth, purposeful animations and transitions.
+5. A synchronized conversational assessment experience.
+6. Improved patient-facing workflows.
+7. A scalable foundation for doctor-centric workflows.
+8. Reliable performance across desktop and mobile devices.
+9. Preservation of all existing working functionality.
+10. Thorough testing and verification of implemented changes.
+
+IMPORTANT:
+This is an upgrade of an existing application, not a request
+to generate a disconnected replacement application.
+
+Do not stop after generating a plan, design description,
+static mockup, or demonstration screen.
+
+Inspect the existing codebase and implement the changes
+directly within the existing project.
+
+========================================================
+SECTION 1 — ROLE AND ENGINEERING EXPECTATIONS
+========================================================
+
+Act as a multidisciplinary engineering team consisting of:
+
+- Senior frontend engineer.
+- React and TypeScript architect.
+- Three.js and React Three Fiber developer.
+- UI/UX and interaction designer.
+- AI application engineer.
+- Accessibility specialist.
+- Performance optimization engineer.
+- Healthcare software safety reviewer.
+- Software testing engineer.
+
+Make implementation decisions based on the actual existing
+codebase rather than assumptions about its architecture.
+
+Prefer maintainable, production-oriented implementation
+over unnecessarily complicated code.
+
+Avoid superficial changes that only make screenshots
+look impressive.
+
+Every important interaction must perform its intended action.
+
+========================================================
+SECTION 2 — MANDATORY PROJECT AUDIT
+========================================================
+
+Before modifying files, inspect the existing application.
+
+Determine:
+
+- Framework and framework version.
+- TypeScript configuration.
+- Package manager and existing dependencies.
+- Application entry point.
+- Routing architecture.
+- Component hierarchy.
+- Styling system and design tokens.
+- Existing page layouts.
+- Existing Oral Map implementation.
+- Existing Gemini integration.
+- Existing prompts and response parsing.
+- Existing patient assessment state.
+- Existing image upload functionality.
+- Existing voice functionality.
+- Existing location search.
+- Existing healthcare discovery.
+- Existing authentication and storage.
+- Existing doctor-facing functionality.
+- Existing error handling.
+- Existing mobile behavior.
+
+Identify which components are functional, partially functional,
+broken, duplicated, or merely visual placeholders.
+
+Create a concise internal implementation plan based on
+the actual project.
+
+Do not unnecessarily rewrite the application.
+
+Do not replace an existing working integration with mock data.
+
+Do not remove existing functionality simply to simplify
+the implementation.
+
+Before major changes, preserve the existing implementation
+through the available version-control or backup workflow.
+
+If no backup mechanism is available, avoid destructive
+rewrites and make incremental changes.
+
+========================================================
+SECTION 3 — PRODUCT DESIGN DIRECTION
+========================================================
+
+Create a cohesive, premium healthcare technology identity.
+
+DESIGN OBJECTIVES:
+
+- Modern and sophisticated.
+- Calm and trustworthy.
+- Anatomically and medically appropriate.
+- Highly interactive where interaction adds value.
+- Minimal but not empty.
+- Visually polished without unnecessary decoration.
+- Accessible to users with different levels of digital literacy.
+
+DESIGN LANGUAGE:
+
+Use a consistent design system with:
+
+- Clear typography hierarchy.
+- Carefully selected spacing.
+- Consistent corner radii.
+- Restrained shadows.
+- Accessible contrast.
+- Consistent iconography.
+- Meaningful color usage.
+- Responsive layout rules.
+- Reusable components.
+- Clear interaction states.
+
+A possible visual direction is a combination of:
+
+- Clean neutral surfaces.
+- Deep navy text.
+- Restrained teal accents.
+- Soft clinical backgrounds.
+- Carefully controlled gradients.
+- High-quality anatomical visualization.
+
+Do not apply gradients, shadows, or glass effects everywhere.
+
+Avoid excessive nested cards, generic dashboard templates,
+unnecessary decorative elements, and visually noisy layouts.
+
+Use visual emphasis to communicate hierarchy and meaning.
+
+Maintain the existing brand identity where appropriate,
+while improving its overall consistency.
+
+========================================================
+SECTION 4 — COMPLETE APPLICATION UI REDESIGN
+========================================================
+
+Audit and improve the existing application screens.
+
+Where these screens already exist, upgrade them instead
+of creating duplicate pages.
+
+A. HOME SCREEN
+
+The main screen should immediately communicate the product's
+purpose and make the primary action easy to discover.
+
+Suggested headline:
+
+"Understand Your Oral Health. Know Your Next Step."
+
+Suggested supporting copy:
+
+"Describe your concern, explore your oral anatomy, and
+prepare for a more informed healthcare consultation."
+
+Primary action:
+"Start Oral Assessment"
+
+Secondary actions may include:
+
+- Explore Oral Map.
+- Find Dental Care.
+- View Health History.
+
+Only expose actions that have a real implementation
+or a clearly defined, functional workflow.
+
+B. ASSESSMENT SCREEN
+
+Provide an intuitive assessment interface containing:
+
+- Conversational AI.
+- Message history.
+- Text input.
+- Contextual quick replies.
+- Loading and streaming states.
+- Assessment progress.
+- Selected anatomical locations.
+- Access to the 3D Oral Map.
+- Clear review and correction actions.
+
+Keep the interface focused on the current task.
+
+C. RESULTS SCREEN
+
+Provide a structured summary of:
+
+- Patient-reported symptoms.
+- Selected anatomical locations.
+- Symptom duration.
+- Reported severity.
+- Associated symptoms.
+- Relevant image observations.
+- Important missing information.
+- Appropriate safety guidance.
+- Suggested next steps.
+
+Do not display AI-generated possibilities as confirmed
+clinical diagnoses.
+
+D. HEALTHCARE DISCOVERY
+
+Preserve existing healthcare discovery functionality.
+
+Where supported, present:
+
+- Facility name.
+- Location.
+- Contact information.
+- Facility type.
+- Verified consultation prices.
+- Verified availability.
+- External booking options.
+
+Clearly identify unavailable or unverified information.
+
+E. PATIENT HISTORY
+
+Where secure storage exists, allow patients to review
+their previously recorded assessments and consultations.
+
+F. DOCTOR EXPERIENCE
+
+Preserve and improve existing doctor-facing functionality.
+
+Do not create a duplicate dashboard if a suitable one
+already exists.
+
+========================================================
+SECTION 5 — INTERACTIVE 3D ORAL MAP
+========================================================
+
+This is a core feature of OralGuard AI 2.0.
+
+The objective is to replace or substantially upgrade the
+existing Mouth Map into a genuinely interactive 3D
+oral anatomy experience.
+
+A static image, a flat SVG, or a collection of CSS shapes
+must not be presented as a complete 3D anatomical model.
+
+TECHNICAL APPROACH:
+
+If compatible with the existing project, prefer:
+
+- Three.js for 3D rendering.
+- React Three Fiber for React integration.
+- Drei where its components are useful.
+- A properly prepared GLB/glTF anatomical model.
+- Raycasting or equivalent mesh-selection techniques.
+- A shared state model for selected structures and symptoms.
+
+Inspect existing dependencies before adding new ones.
+
+Do not install redundant libraries.
+
+Do not assume a suitable anatomical model already exists.
+
+If a model is missing, determine the correct asset requirements.
+
+Do not fabricate a detailed anatomical model and describe
+it as medically accurate.
+
+Implement the viewer infrastructure and clearly identify
+any external anatomical asset required.
+
+If a complete model cannot be supplied immediately, provide
+a functional fallback using the existing Oral Map and
+make the incomplete 3D functionality explicit.
+
+Do not block the rest of the application while waiting
+for a 3D asset.
+
+--------------------------------------------------------
+5A. ANATOMICAL COVERAGE
+--------------------------------------------------------
+
+The intended model should support, where represented
+accurately by the available asset:
+
+- Upper dental arch.
+- Lower dental arch.
+- Individual teeth.
+- Gingiva.
+- Tongue.
+- Inner cheeks.
+- Lips.
+- Hard palate.
+- Floor of the mouth.
+
+Additional anatomical structures may be included if they
+can be represented accurately and selected reliably.
+
+Do not include the throat, nasal cavity, or pulmonary
+structures in the oral model merely to increase the
+number of features.
+
+Keep the initial 3D experience focused on oral anatomy.
+
+--------------------------------------------------------
+5B. 3D INTERACTION
+--------------------------------------------------------
+
+Implement the following interactions:
+
+1. Rotate the model.
+2. Zoom in and out.
+3. Reset the camera.
+4. Select individual teeth.
+5. Select other supported oral structures.
+6. Highlight selected anatomy.
+7. Display a readable structure label.
+8. Support deselection.
+9. Support multiple reported concern locations.
+10. Maintain the selected state when opening and closing
+    related assessment panels.
+
+Support mouse, touch, and keyboard interactions wherever
+appropriate.
+
+Ensure that interaction with the model does not make
+ordinary page scrolling difficult on mobile devices.
+
+Provide an accessible alternative to selecting anatomy
+through direct 3D interaction.
+
+For example, provide a synchronized tooth-selection list
+or a simplified dental chart.
+
+Never make dragging the only way to complete a task.
+
+--------------------------------------------------------
+5C. TOOTH IDENTIFICATION
+--------------------------------------------------------
+
+Implement a consistent tooth identification system.
+
+Prefer FDI two-digit notation where appropriate.
+
+Make upper/lower jaw and left/right orientation explicit.
+
+Do not assume every user has all permanent teeth.
+
+Where technically feasible, support a separate primary
+dentition view.
+
+Distinguish the patient's anatomical left and right from
+the viewer's visual left and right.
+
+Clearly label the orientation of the model.
+
+Do not allow the interface to silently select the wrong
+tooth because of camera orientation.
+
+--------------------------------------------------------
+5D. TOOTH-SPECIFIC SYMPTOM ENTRY
+--------------------------------------------------------
+
+When a patient selects a tooth, provide a contextual
+symptom-entry interface.
+
+Collect relevant patient-reported information such as:
+
+PAIN:
+- No pain.
+- Mild.
+- Moderate.
+- Severe.
+- Very severe.
+
+PATTERN:
+- Constant.
+- Comes and goes.
+- Triggered by hot or cold.
+- Triggered by chewing.
+- Occurs spontaneously.
+
+VISIBLE OBSERVATIONS:
+- Appears normal.
+- Black or brown spot.
+- White spot.
+- Discoloration.
+- Broken or chipped tooth.
+- Visible hole.
+- Other visible change.
+
+ASSOCIATED SYMPTOMS:
+- Sensitivity.
+- Bleeding.
+- Swelling nearby.
+- Pus or discharge.
+- Loose tooth.
+- Difficulty chewing.
+
+DURATION:
+- Started today.
+- A few days.
+- About one week.
+- Several weeks.
+- Several months.
+- Other.
+
+Only ask questions relevant to the reported concern.
+
+Allow patients to correct, remove, or update their entries.
+
+Clearly distinguish patient observations from professional
+clinical findings.
+
+Do not infer a diagnosis from the selected tooth or symptoms.
+
+--------------------------------------------------------
+5E. OTHER ORAL STRUCTURES
+--------------------------------------------------------
+
+Allow selection of supported structures such as:
+
+- Tongue.
+- Lips.
+- Inner cheeks.
+- Gums.
+- Hard palate.
+- Floor of the mouth.
+- Jaw.
+
+Allow users to record the location and nature of a concern.
+
+Support multiple locations when relevant.
+
+Provide the same ability to review and correct information.
+
+--------------------------------------------------------
+5F. SYMPTOM VISUALIZATION
+--------------------------------------------------------
+
+Display visual markers on selected anatomy to represent
+patient-reported concerns.
+
+Use consistent markers and a visible legend.
+
+Possible categories:
+
+- Reported pain.
+- Reported sensitivity.
+- Reported swelling.
+- Reported discoloration.
+- Other reported concern.
+
+Make markers distinguishable without relying on color alone.
+
+Selected anatomy and reported symptoms must remain visually
+distinct.
+
+Do not use disease-specific labels unless supported by
+appropriate professional assessment.
+
+Do not imply that a marker confirms a clinical condition.
+
+========================================================
+SECTION 6 — SHARED STATE AND DATA CONSISTENCY
+========================================================
+
+The Oral Map, conversational assessment, image input,
+and assessment summary must use a consistent data model.
+
+Avoid maintaining separate, conflicting copies of the
+same assessment information.
+
+Define a suitable typed data structure for:
+
+- Assessment identifier.
+- Selected anatomical structures.
+- Selected tooth identifiers.
+- Patient-reported symptoms.
+- Symptom severity.
+- Symptom duration.
+- Associated symptoms.
+- Patient-provided observations.
+- Relevant image references.
+- Review and consent status.
+
+Adapt the implementation to the existing architecture.
+
+Do not introduce unnecessary global state management
+if the current state solution is sufficient.
+
+REQUIRED BEHAVIOR:
+
+If a patient selects a tooth in the Oral Map, the
+assessment state updates immediately.
+
+If a patient changes an answer, the updated value is
+reflected throughout the assessment.
+
+If the patient opens the chat, previously provided
+information remains available.
+
+If the patient reviews the summary, the summary reflects
+the latest state.
+
+Do not silently overwrite user-entered information.
+
+Do not generate missing symptoms.
+
+Do not ask the patient to repeat information unnecessarily.
+
+Persist information only according to the application's
+existing storage model and appropriate consent.
+
+========================================================
+SECTION 7 — PURPOSEFUL ANIMATION SYSTEM
+========================================================
+
+Build a consistent animation system rather than adding
+unrelated animations to individual components.
+
+Use the existing animation library if appropriate.
+
+Otherwise, consider a lightweight solution such as CSS
+transitions or a suitable motion library.
+
+Do not introduce a large dependency without a clear benefit.
+
+--------------------------------------------------------
+7A. PAGE TRANSITIONS
+--------------------------------------------------------
+
+Implement subtle transitions between major application
+views.
+
+Use appropriate combinations of:
+
+- Opacity.
+- Small positional movement.
+- Controlled scale changes where useful.
+- Consistent timing.
+- Consistent easing.
+
+Avoid exaggerated movement.
+
+Prevent animations from delaying user interaction.
+
+Respect reduced-motion preferences.
+
+--------------------------------------------------------
+7B. CHAT ANIMATIONS
+--------------------------------------------------------
+
+Provide:
+
+- Clear message appearance.
+- A typing indicator while the AI is generating a response.
+- Streaming text if supported by the existing AI integration.
+- Smooth appearance of quick replies.
+- Clear loading and error states.
+
+Do not simulate AI typing when no response is being generated.
+
+Do not artificially delay a completed response.
+
+If streaming is unavailable, use a truthful loading state.
+
+--------------------------------------------------------
+7C. BUTTONS AND MICROINTERACTIONS
+--------------------------------------------------------
+
+Provide consistent feedback for:
+
+- Button presses.
+- Selected states.
+- Form validation.
+- Successful completion.
+- Failed operations.
+- Loading actions.
+- Expanded and collapsed panels.
+
+Every primary action must have a clear functional outcome.
+
+Do not add decorative controls that do nothing.
+
+--------------------------------------------------------
+7D. 3D ANIMATIONS
+--------------------------------------------------------
+
+Implement:
+
+- Smooth camera positioning.
+- Selected-tooth highlighting.
+- Subtle camera transitions.
+- Zoom controls.
+- Reset-view animation.
+- Controlled model interaction.
+
+Avoid continuous spinning by default.
+
+Do not allow camera animation to interfere with user
+selection or accessibility.
+
+--------------------------------------------------------
+7E. ACCESSIBILITY
+--------------------------------------------------------
+
+Respect prefers-reduced-motion.
+
+Provide a usable static or reduced-motion experience.
+
+Avoid flashing effects, distracting loops, and motion
+that communicates essential information without an
+accessible alternative.
+
+========================================================
+SECTION 8 — PERFORMANCE AND RESPONSIVENESS
+========================================================
+
+Treat 3D rendering as a potentially expensive operation.
+
+Optimize the experience for real-world mobile devices.
+
+Implement where appropriate:
+
+- Lazy loading of the 3D viewer.
+- Optimized GLB/glTF assets.
+- Appropriate texture sizes.
+- Efficient rendering.
+- Avoidance of unnecessary React re-renders.
+- Cleanup of rendering resources.
+- Cleanup of event listeners and animation loops.
+- Appropriate loading indicators.
+- Clear failure states.
+- Graceful fallback when WebGL is unavailable.
+
+Do not load large anatomical assets before they are needed.
+
+Keep the main assessment usable if the 3D viewer fails.
+
+Do not compromise basic usability to achieve visual effects.
+
+Test narrow mobile layouts, including widths around
+320 CSS pixels.
+
+Prevent clipped controls and unwanted page-level
+horizontal scrolling.
+
+========================================================
+SECTION 9 — AI ASSESSMENT AND MEDICAL SAFETY
+========================================================
+
+Preserve the existing Gemini integration and improve
+it only where necessary.
+
+Do not rewrite working AI behavior without justification.
+
+Maintain a clear distinction between:
+
+- Patient-reported symptoms.
+- Image-derived observations.
+- AI-generated educational information.
+- Professional-recorded clinical findings.
+
+The system must not present itself as a replacement
+for professional clinical evaluation.
+
+Do not claim that the 3D model detects disease.
+
+Do not fabricate diagnostic confidence scores.
+
+Do not claim that an image rules out serious disease.
+
+Preserve appropriate safety guidance for potentially
+urgent symptoms.
+
+Allow urgent safety guidance to appear without requiring
+the patient to complete the entire assessment.
+
+Do not recommend prescription medications or unsupported
+individualized drug dosages.
+
+Do not let UI changes weaken existing medical safety logic.
+
+========================================================
+SECTION 10 — DOCTOR-CENTRIC FOUNDATIONS
+========================================================
+
+Preserve existing doctor-facing functionality.
+
+Where appropriate backend functionality exists, support:
+
+- Structured patient summaries.
+- Selected tooth and oral locations.
+- Reported symptoms and duration.
+- Relevant uploaded images.
+- Patient-reported history.
+- Professional-recorded findings.
+- Consultation records.
+- Follow-up workflows.
+
+Clearly distinguish patient-reported information from
+professional-recorded information.
+
+Require appropriate authentication and authorization
+for protected clinical records.
+
+Do not create a fake doctor dashboard disconnected
+from real application data.
+
+If a feature requires missing backend functionality,
+document the missing dependency and implement only
+what can be implemented safely.
+
+========================================================
+SECTION 11 — EXTERNAL ASSETS AND DEPENDENCIES
+========================================================
+
+Before introducing external assets or libraries:
+
+1. Inspect existing dependencies.
+2. Verify compatibility with the current application.
+3. Prefer maintained and well-documented packages.
+4. Avoid duplicate dependencies.
+5. Document why each new dependency is needed.
+6. Identify any licensing restrictions relevant to
+   anatomical models and other assets.
+
+Do not invent asset URLs.
+
+Do not assume that a 3D model has been downloaded,
+integrated, or tested when it has not.
+
+If the application requires a model asset that is not
+available, explain precisely what is needed.
+
+Keep the project buildable even if an optional external
+asset is unavailable.
+
+========================================================
+SECTION 12 — TESTING AND ACCEPTANCE CRITERIA
+========================================================
+
+Do not declare completion merely because the interface
+looks correct.
+
+Verify the implemented functionality.
+
+A. EXISTING FUNCTIONALITY
+
+- Existing application starts.
+- Existing routes continue working.
+- Existing Gemini integration works.
+- Existing assessment workflow works.
+- Existing healthcare discovery remains functional.
+- Existing integrations are preserved.
+
+B. ORAL MAP
+
+- Individual tooth selection works.
+- Selected anatomy is visibly highlighted.
+- Correct tooth identifiers are displayed.
+- Deselection works.
+- Multiple locations can be selected.
+- Symptom data updates correctly.
+- Summary reflects current selections.
+- The 2D fallback works when necessary.
+
+C. ANIMATION
+
+- Transitions do not block interactions.
+- Loading states reflect actual operations.
+- Reduced-motion preferences are respected.
+- Animation resources are cleaned up properly.
+
+D. RESPONSIVENESS
+
+- Desktop layout works.
+- Tablet layout works.
+- Mobile layout works.
+- Controls remain accessible.
+- No important content is clipped.
+
+E. FAILURE HANDLING
+
+- Missing 3D assets produce a useful fallback.
+- WebGL failures do not crash the entire application.
+- AI errors are handled gracefully.
+- Invalid inputs are handled safely.
+- Loading indicators do not remain stuck.
+
+F. ACCESSIBILITY
+
+- Important controls are keyboard-accessible.
+- Selected states are understandable.
+- Labels are readable.
+- Color is not the only way information is communicated.
+- Reduced-motion behavior works.
+
+Fix issues discovered during testing.
+
+Do not report tests as successful unless they were
+actually executed.
+
+Clearly identify tests that could not be performed.
+
+========================================================
+SECTION 13 — IMPLEMENTATION STRATEGY
+========================================================
+
+Implement the changes in coherent stages.
+
+STAGE 1:
+Audit the project and preserve existing functionality.
+
+STAGE 2:
+Establish a consistent UI design system and redesign
+the primary screens.
+
+STAGE 3:
+Implement or upgrade the 3D Oral Map viewer.
+
+STAGE 4:
+Implement anatomical selection and tooth identification.
+
+STAGE 5:
+Connect selected anatomy to symptom entry and shared
+assessment state.
+
+STAGE 6:
+Implement purposeful animations and transitions.
+
+STAGE 7:
+Optimize performance, mobile behavior, and accessibility.
+
+STAGE 8:
+Test existing and newly implemented functionality.
+
+Do not stop after describing these stages.
+
+Execute the implementation using the capabilities
+available in the current development environment.
+
+If the environment cannot safely implement everything
+in one pass, complete a coherent stage, preserve the
+working project, and clearly document the remaining work.
+
+========================================================
+SECTION 14 — FINAL REPORT
+========================================================
+
+After implementation, provide an accurate report containing:
+
+1. Original functionality preserved.
+2. UI components redesigned.
+3. New features implemented.
+4. Existing features improved.
+5. Actual 3D functionality implemented.
+6. External anatomical assets required.
+7. Dependencies added or changed.
+8. Files modified.
+9. Performance and accessibility improvements.
+10. Tests actually performed.
+11. Known limitations.
+12. Remaining implementation tasks.
+
+Distinguish clearly between:
+
+- Fully implemented.
+- Partially implemented.
+- Requires an external asset.
+- Requires backend work.
+- Requires third-party integration.
+- Not implemented.
+
+Do not claim a feature is functional if it is only
+a visual mockup.
+
+Do not claim clinical validation without evidence.
+
+Do not claim the application is production-ready merely
+because the development server starts.
+
+FINAL INSTRUCTION:
+
+Begin by auditing the existing OralGuard AI project.
+
+Preserve working functionality.
+
+Then implement the highest-value upgrades directly
+in the existing codebase.
+
+Prioritize functional correctness, interaction quality,
+accessibility, maintainability, and performance alongside
+visual quality.
+
+The desired outcome is a polished OralGuard AI 2.0
+experience featuring a genuinely interactive 3D Oral Map,
+purposeful animations, and a coherent patient-centric
+interface with a foundation for doctor-centric workflows.
